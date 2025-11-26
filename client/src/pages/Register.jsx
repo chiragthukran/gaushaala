@@ -24,7 +24,7 @@ const Register = () => {
         }
 
         try {
-            await axios.post(`${API_URL} /api/auth / register`, { username, password, shelterId });
+            await axios.post(`${API_URL}/api/auth/register`, { username, password, shelterId });
             navigate('/login');
         } catch (err) {
             setError(err.response?.data?.message || 'Registration failed');
