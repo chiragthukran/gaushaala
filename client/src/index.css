@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F772D;
+  --color-secondary: #90A955;
+  --color-accent: #ECF39E;
+  --color-dark: #132A13;
+  --color-light: #F4F7F5;
+
+  --font-sans: 'Inter', 'sans-serif';
+}
+
+body {
+  @apply bg-light text-dark font-sans;
+}
